@@ -1,7 +1,24 @@
-# Basketball Data Science Project
-This was the final project of my Elements of Data Science class. The goal of this project was to see whether there was an association between advanced metrics (PER, EFF, etc) and positions (PG, SG, etc). In other words, do these metrics tend to favor certain positions over others?
+# Basketball Data Science
 
-Part One of the Project (Data Exploration Phase) can be seen here: https://viren-velacheri.github.io/project1/#Name:_Viren_Velacheri,_EID:_vv6898
+Do advanced basketball metrics favor certain positions? This project explores whether metrics such as PER and EFF are associated with player positions (PG, SG, SF, PF, C), then tests how well those metrics predict position.
 
+Final project for **Elements of Data Science** at UT Austin (December 2021).
 
-Part Two of the Project (Prediction/Classifying Phase) can be see here: https://viren-velacheri.github.io/project2/#Name:_Viren_Velacheri,_EID:_vv6898
+## Highlights
+
+- Joined two player statistics datasets into one table of nearly 1,000 players
+- Explored metrics such as PER, WS and VORP with visualization, PCA and clustering
+- Built classification models (linear regression and KNN) to predict whether a player is a guard, with a linear regression AUC of **0.71**
+
+## Reports
+
+| Part | Focus | Link |
+|---|---|---|
+| 1 | Wrangling, exploration and visualization | [View report](https://viren-velacheri.github.io/project1/) |
+| 2 | Data mining, classification and prediction | [View report](https://viren-velacheri.github.io/project2/) |
+
+The rendered HTML for both parts is also saved in this repository.
+
+## Tools
+
+R, R Markdown, tidyverse, ggplot2, caret, cluster
